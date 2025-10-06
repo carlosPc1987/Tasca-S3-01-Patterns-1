@@ -1,4 +1,6 @@
 package org.example.nivel2.interfaces;
 
-public class Address {
+public interface Address {
+    String getFullAddress();
 }
+

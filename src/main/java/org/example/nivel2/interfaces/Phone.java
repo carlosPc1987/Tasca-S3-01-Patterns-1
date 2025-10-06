@@ -1,4 +1,6 @@
 package org.example.nivel2.interfaces;
 
-public class Phone {
+public interface Phone {
+    String getFormattedNumber();
 }
+

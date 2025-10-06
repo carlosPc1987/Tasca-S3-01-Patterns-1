@@ -5,6 +5,7 @@ import org.example.nivel1.application.UndoManager;
 
 public class Main {
     public static void main(String[] args) {
+
         new UndoManager().run();
     }
 }

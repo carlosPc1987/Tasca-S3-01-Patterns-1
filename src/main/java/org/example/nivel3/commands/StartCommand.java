@@ -1,6 +1,5 @@
-package org.example.nivel3.comands;
+package org.example.nivel3.commands;
 
-import org.example.nivel3.comands.StartCommand;
 import org.example.nivel3.interfaces.Command;
 import org.example.nivel3.interfaces.Vehicle;
 

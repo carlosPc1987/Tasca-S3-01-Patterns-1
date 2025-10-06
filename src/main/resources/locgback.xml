@@ -1,0 +1,31 @@
+<configuration>
+
+    <!-- Appender único: consola -->
+    <appender name="CONSOLE" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder>
+            <pattern>%d{HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n</pattern>
+        </encoder>
+    </appender>
+
+    <!-- Appender único: archivo compartido -->
+    <appender name="FILE" class="ch.qos.logback.core.FileAppender">
+        <file>logs/app.log</file>
+        <append>true</append>
+        <encoder>
+            <pattern>%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n</pattern>
+        </encoder>
+    </appender>
+
+    <!-- Logger para tu aplicación principal -->
+    <logger name="org.example.nivel3" level="DEBUG" additivity="false">
+        <appender-ref ref="CONSOLE" />
+        <appender-ref ref="FILE" />
+    </logger>
+
+    <!-- Logger para tus tests (si los tienes en otro paquete) -->
+    <logger name="org.example.nivel3.tests" level="ERROR" additivity="false"/>
+    <root level="ERROR">
+            <appender-ref ref="STDOUT"/>
+    </root>
+
+</configuration>
